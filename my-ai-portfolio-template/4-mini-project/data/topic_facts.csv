@@ -1,0 +1,131 @@
+fact_id,subject,topic,fact,difficulty
+F001,DBMS,Database,A database is an organized collection of data stored for efficient access and management.,Easy
+F002,DBMS,DBMS,"A DBMS is software used to define, create, store, retrieve, and manage data in databases.",Easy
+F003,DBMS,Primary Key,A primary key uniquely identifies each row in a relational table.,Easy
+F004,DBMS,Foreign Key,A foreign key is a column or set of columns that references a key in another or the same table.,Easy
+F005,DBMS,SQL,"SQL is a language commonly used to define, query, and manipulate relational databases.",Easy
+F006,DBMS,Normalization,Normalization organizes relational tables to reduce redundancy and update anomalies.,Medium
+F007,DBMS,First Normal Form,A relation is in first normal form when each attribute contains atomic values and there are no repeating groups.,Medium
+F008,DBMS,Second Normal Form,A relation in 2NF is in 1NF and every non-key attribute is fully functionally dependent on each candidate key.,Hard
+F009,DBMS,Third Normal Form,A relation in 3NF is in 2NF and has no transitive dependency of non-key attributes on a candidate key.,Hard
+F010,DBMS,ACID,"ACID stands for Atomicity, Consistency, Isolation, and Durability, properties associated with reliable transactions.",Easy
+F011,DBMS,Atomicity,Atomicity means a transaction is treated as an indivisible unit: all its operations succeed or none do.,Medium
+F012,DBMS,Consistency,Consistency means a committed transaction preserves the database's defined integrity constraints.,Medium
+F013,DBMS,Isolation,Isolation concerns how concurrently executing transactions are kept from interfering with one another.,Medium
+F014,DBMS,Durability,"Durability means committed changes survive subsequent failures, subject to the system's guarantees.",Medium
+F015,DBMS,Index,A database index is an auxiliary data structure that can speed up data retrieval at the cost of storage and update overhead.,Easy
+F016,DBMS,View,A view is a named query whose result is presented like a virtual table.,Easy
+F017,DBMS,Transaction,A transaction is a logical unit of database work that may contain one or more operations.,Easy
+F018,DBMS,COMMIT,COMMIT makes the changes of the current transaction permanent according to the DBMS transaction rules.,Easy
+F019,DBMS,ROLLBACK,"ROLLBACK undoes uncommitted changes in the current transaction, subject to DBMS behavior.",Easy
+F020,DBMS,Join,A SQL JOIN combines rows from two or more tables using a related-column condition or join rule.,Easy
+F021,OS,Operating System,An operating system manages computer hardware resources and provides services to application programs.,Easy
+F022,OS,Kernel,The kernel is the core part of an operating system that manages resources and provides essential system services.,Easy
+F023,OS,Process,"A process is a program in execution, together with its execution state and allocated resources.",Easy
+F024,OS,Thread,A thread is a unit of execution within a process; threads in a process commonly share its address space.,Easy
+F025,OS,Context Switch,A context switch saves the state of one execution context and restores another so the CPU can switch tasks.,Medium
+F026,OS,Scheduling,CPU scheduling selects which ready process or thread should run next on a processor.,Easy
+F027,OS,Round Robin,Round Robin scheduling assigns each ready process a time slice in cyclic order.,Medium
+F028,OS,Deadlock,A deadlock is a state in which a set of processes are blocked because each is waiting for a resource held by another in the set.,Medium
+F029,OS,Mutual Exclusion,Mutual exclusion ensures that only one process or thread at a time enters a protected critical section for a shared resource.,Medium
+F030,OS,Semaphore,A semaphore is a synchronization primitive that uses a counter and atomic operations to coordinate access to resources.,Medium
+F031,OS,Virtual Memory,Virtual memory gives processes a virtual address space that the operating system and hardware map to physical memory.,Easy
+F032,OS,Paging,Paging divides virtual memory into fixed-size pages and physical memory into fixed-size frames.,Medium
+F033,OS,Page Fault,A page fault occurs when a memory reference requires a page that is not currently mapped as present in physical memory.,Medium
+F034,OS,Thrashing,Thrashing occurs when a system spends excessive time moving pages between memory and storage rather than executing useful work.,Hard
+F035,OS,System Call,A system call is a controlled interface through which a user program requests a service from the operating-system kernel.,Medium
+F036,OS,File System,"A file system defines how data is named, organized, stored, and retrieved on a storage device.",Easy
+F037,OS,Interrupt,An interrupt is an event that causes the processor to pause its current flow and run an interrupt handler.,Medium
+F038,OS,User Mode,User mode restricts program privileges to protect the operating system and other processes.,Medium
+F039,OS,Kernel Mode,Kernel mode allows privileged instructions and direct access to protected system resources.,Medium
+F040,OS,Multiprogramming,Multiprogramming keeps multiple programs in memory so the CPU can work on another when one is waiting.,Medium
+F041,Computer Networks,Computer Network,A computer network is a group of connected devices that exchange data and share resources.,Easy
+F042,Computer Networks,IP Address,An IP address identifies a network interface for communication using the Internet Protocol.,Easy
+F043,Computer Networks,IPv4,"IPv4 uses 32-bit addresses, commonly written in dotted-decimal notation.",Easy
+F044,Computer Networks,IPv6,IPv6 uses 128-bit addresses and was designed to provide a vastly larger address space than IPv4.,Easy
+F045,Computer Networks,MAC Address,"A MAC address is a link-layer identifier associated with a network interface, typically used on a local network.",Medium
+F046,Computer Networks,DNS,The Domain Name System translates domain names into information such as IP addresses.,Easy
+F047,Computer Networks,HTTP,HTTP is an application-layer protocol used for transferring web resources between clients and servers.,Easy
+F048,Computer Networks,HTTPS,"HTTPS is HTTP protected by TLS, providing encryption and authentication for the connection.",Medium
+F049,Computer Networks,TCP,"TCP is a connection-oriented transport protocol that provides reliable, ordered byte-stream delivery.",Medium
+F050,Computer Networks,UDP,UDP is a connectionless transport protocol that provides datagrams without TCP's built-in reliability and ordering guarantees.,Medium
+F051,Computer Networks,Router,A router forwards packets between networks using network-layer addressing and routing information.,Easy
+F052,Computer Networks,Switch,A network switch commonly forwards Ethernet frames within a LAN using MAC address information.,Easy
+F053,Computer Networks,OSI Model,The OSI reference model describes networking functions in seven layers.,Easy
+F054,Computer Networks,Physical Layer,The physical layer concerns transmission of raw bits over a physical medium.,Medium
+F055,Computer Networks,Data Link Layer,The data link layer provides node-to-node delivery over a link and handles framing and link-level addressing.,Medium
+F056,Computer Networks,Network Layer,The network layer handles logical addressing and forwarding packets across interconnected networks.,Medium
+F057,Computer Networks,Transport Layer,"The transport layer provides process-to-process communication services, such as TCP and UDP.",Medium
+F058,Computer Networks,Subnet Mask,An IPv4 subnet mask identifies which address bits represent the network prefix and which represent the host portion.,Medium
+F059,Computer Networks,Latency,Network latency is the time taken for data to travel from a source to a destination or for a specified round trip.,Easy
+F060,Computer Networks,Bandwidth,"Bandwidth describes a link's data-carrying capacity, commonly measured in bits per second.",Easy
+F061,Data Structures,Array,"An array stores elements in indexed positions, typically in contiguous memory in common low-level implementations.",Easy
+F062,Data Structures,Linked List,A linked list stores elements in nodes connected by references or pointers.,Easy
+F063,Data Structures,Stack,"A stack is a last-in, first-out (LIFO) data structure.",Easy
+F064,Data Structures,Queue,"A queue is a first-in, first-out (FIFO) data structure.",Easy
+F065,Data Structures,Circular Queue,A circular queue reuses positions by treating the storage as wrapping from the last position to the first.,Medium
+F066,Data Structures,Deque,A deque is a double-ended queue that supports insertion and deletion at both ends.,Easy
+F067,Data Structures,Tree,"A tree is a hierarchical data structure made of nodes connected by edges, with a designated root in a rooted tree.",Easy
+F068,Data Structures,Binary Tree,A binary tree is a tree in which each node has at most two children.,Easy
+F069,Data Structures,Binary Search Tree,"A binary search tree orders keys so that keys in the left subtree are smaller and keys in the right subtree are larger, under its ordering convention.",Medium
+F070,Data Structures,Heap,A binary heap is a complete binary tree that satisfies the heap-order property.,Medium
+F071,Data Structures,Graph,A graph consists of vertices and edges connecting pairs of vertices.,Easy
+F072,Data Structures,BFS,"Breadth-first search explores a graph level by level, commonly using a queue.",Medium
+F073,Data Structures,DFS,"Depth-first search explores along a path before backtracking, commonly using recursion or an explicit stack.",Medium
+F074,Data Structures,Hash Table,A hash table uses a hash function to map keys to positions in an underlying table.,Medium
+F075,Data Structures,Collision,A hash collision occurs when two different keys map to the same hash-table location or bucket.,Medium
+F076,Data Structures,Big O,Big O notation describes an asymptotic upper bound on how an algorithm's resource use grows with input size.,Medium
+F077,Data Structures,Binary Search,Binary search finds a target in a sorted search space by repeatedly halving the remaining range.,Easy
+F078,Data Structures,Merge Sort,"Merge sort is a comparison sorting algorithm that divides data into parts, sorts them, and merges the sorted parts.",Medium
+F079,Data Structures,Quick Sort,Quicksort partitions elements around a pivot and recursively sorts the partitions.,Medium
+F080,Data Structures,Recursion,Recursion is a technique in which a function or procedure calls itself to solve smaller instances of a problem.,Easy
+F081,Programming,Compiler,"A compiler translates source code into another form, often machine code or an intermediate representation.",Easy
+F082,Programming,Interpreter,"An interpreter executes a program by processing its instructions at runtime, often without producing a standalone native executable.",Medium
+F083,Programming,Variable,A variable is a named or otherwise addressable storage location associated with a value in a program.,Easy
+F084,Programming,Data Type,A data type defines a set of values and the operations that can be performed on those values.,Easy
+F085,Programming,Function,A function is a reusable unit of code that can accept inputs and may return a result.,Easy
+F086,Programming,Pointer,A pointer is a value that refers to a memory location or object.,Medium
+F087,Programming,Exception,An exception is an event or object representing an error or unusual condition during program execution.,Medium
+F088,Programming,Recursion Base Case,A base case is a condition that stops recursive calls from continuing indefinitely.,Easy
+F089,Programming,Object-Oriented Programming,Object-oriented programming organizes software around objects that combine data with related behavior.,Easy
+F090,Programming,Encapsulation,Encapsulation bundles data with the methods that operate on it and controls access to an object's internal state.,Medium
+F091,Programming,Inheritance,Inheritance allows a class or type to derive properties or behavior from another class or type.,Easy
+F092,Programming,Polymorphism,Polymorphism allows the same interface or operation to work with values of different underlying types.,Medium
+F093,Programming,Abstraction,Abstraction exposes essential behavior while hiding implementation details that are not needed by the user.,Easy
+F094,Programming,API,An application programming interface (API) defines how software components or systems interact.,Easy
+F095,Programming,JSON,"JSON is a text-based data-interchange format built from objects, arrays, strings, numbers, booleans, and null.",Easy
+F096,Programming,Git,Git is a distributed version control system used to track changes in files and coordinate development.,Easy
+F097,Software Engineering,Software Testing,Software testing evaluates software to find defects and assess whether it meets specified requirements.,Easy
+F098,Software Engineering,Unit Testing,"Unit testing checks small, isolated units of software, such as individual functions or methods.",Easy
+F099,Software Engineering,Integration Testing,Integration testing checks whether combined software components interact correctly.,Medium
+F100,Software Engineering,Regression Testing,Regression testing checks that changes have not adversely affected previously working functionality.,Medium
+F101,Software Engineering,Agile,"Agile is an approach to software development that emphasizes iterative delivery, collaboration, and adaptation to change.",Easy
+F102,Software Engineering,Waterfall Model,"The waterfall model organizes development into sequential phases, with each phase generally completed before the next begins.",Easy
+F103,Software Engineering,Requirements,"Software requirements describe capabilities, constraints, or qualities that a system must satisfy.",Easy
+F104,Software Engineering,Version Control,Version control records changes to files over time and supports collaboration and recovery of earlier versions.,Easy
+F105,Cybersecurity,Encryption,Encryption transforms readable data into ciphertext using an algorithm and key so that it is protected from unauthorized reading.,Easy
+F106,Cybersecurity,Hash Function,A cryptographic hash function maps input data to a fixed-length digest and is designed to make certain attacks computationally infeasible.,Medium
+F107,Cybersecurity,Authentication,"Authentication is the process of verifying the identity of a user, device, or system.",Easy
+F108,Cybersecurity,Authorization,Authorization determines which resources or actions an authenticated identity is permitted to access.,Easy
+F109,Cybersecurity,Phishing,Phishing is a deceptive attempt to obtain sensitive information by impersonating a trustworthy entity.,Easy
+F110,Cybersecurity,Multi-Factor Authentication,Multi-factor authentication requires evidence from at least two different authentication-factor categories.,Medium
+F111,Cybersecurity,Firewall,A firewall monitors and controls network traffic according to a defined security policy.,Easy
+F112,Cybersecurity,Least Privilege,The principle of least privilege gives an account or process only the permissions needed to perform its task.,Medium
+F113,Cybersecurity,SQL Injection,SQL injection is an attack in which untrusted input alters the structure or meaning of a SQL query.,Medium
+F114,Cybersecurity,Cross-Site Scripting,Cross-site scripting (XSS) occurs when attacker-controlled script content is delivered to and executed by users' browsers in a vulnerable application context.,Hard
+F115,Artificial Intelligence,Artificial Intelligence,Artificial intelligence is the field of building systems that perform tasks commonly associated with human intelligence.,Easy
+F116,Artificial Intelligence,Machine Learning,Machine learning develops algorithms that learn patterns from data to make predictions or decisions.,Easy
+F117,Artificial Intelligence,Supervised Learning,Supervised learning trains a model using examples that include input data and corresponding target labels or values.,Easy
+F118,Artificial Intelligence,Unsupervised Learning,Unsupervised learning seeks patterns or structure in data without supplied target labels.,Easy
+F119,Artificial Intelligence,Reinforcement Learning,Reinforcement learning trains an agent to choose actions through interaction with an environment and feedback such as rewards.,Medium
+F120,Artificial Intelligence,Classification,Classification is a supervised learning task that predicts a discrete class label.,Easy
+F121,Artificial Intelligence,Regression,Regression is a learning task that predicts a continuous numerical value.,Easy
+F122,Artificial Intelligence,Overfitting,Overfitting occurs when a model fits training data too closely and performs poorly on new data.,Medium
+F123,Artificial Intelligence,Training Data,Training data is the dataset used to fit a machine-learning model's parameters.,Easy
+F124,Artificial Intelligence,Test Data,Test data is held-out data used to evaluate a trained model's performance on examples not used for fitting.,Easy
+F125,Artificial Intelligence,Neural Network,An artificial neural network is a model composed of interconnected computational units arranged in layers.,Medium
+F126,Artificial Intelligence,CNN,A convolutional neural network uses convolutional operations and is widely used for grid-like data such as images.,Medium
+F127,Artificial Intelligence,NLP,Natural language processing (NLP) concerns computational methods for working with human language.,Easy
+F128,Artificial Intelligence,Confusion Matrix,A confusion matrix summarizes classification results by comparing predicted classes with actual classes.,Medium
+F129,Artificial Intelligence,Precision,Precision is the proportion of predicted positive cases that are actually positive.,Medium
+F130,Artificial Intelligence,Recall,Recall is the proportion of actual positive cases that are correctly identified as positive.,Medium
