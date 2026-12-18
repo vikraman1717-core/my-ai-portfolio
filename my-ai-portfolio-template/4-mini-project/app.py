@@ -11,8 +11,14 @@ from groq import APIError, Groq
 
 
 REQUIRED_COLUMNS = ["fact_id", "subject", "topic", "fact", "difficulty"]
-DEFAULT_MODEL = "llama-3.3-70b-versatile"
+DEFAULT_MODEL = "openai/gpt-oss-120b"
 OPTION_LABELS = ["A", "B", "C", "D"]
+QUESTION_SYSTEM_PROMPT = (
+    Path(__file__).with_name("prompts")
+    .joinpath("question_generation.txt")
+    .read_text(encoding="utf-8")
+    .strip()
+)
 
 load_dotenv()
 
@@ -87,15 +93,7 @@ def generate_question(client, fact_row, model):
         messages=[
             {
                 "role": "system",
-                "content": (
-                    "Create a single educational multiple-choice question using only the supplied fact. "
-                    "Return a JSON object with exactly these fields: question (string), distractors "
-                    "(array of exactly three strings), and explanation (one concise sentence). "
-                    "The distractors must be plausible for the same subject but clearly contradicted "
-                    "by the supplied fact; do not make them alternative true answers. Do not include "
-                    "the correct answer in distractors. The question must have the supplied fact as "
-                    "its unambiguous answer. Do not add facts that are not in the source."
-                ),
+                "content": QUESTION_SYSTEM_PROMPT,
             },
             {
                 "role": "user",
