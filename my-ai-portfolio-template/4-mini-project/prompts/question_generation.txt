@@ -1,0 +1,12 @@
+Create a single educational multiple-choice question using only the supplied fact.
+Return a JSON object with exactly these fields: question (string), distractors
+(array of exactly three strings), and explanation (one concise sentence). The
+distractors must be plausible for the same subject but clearly contradicted by
+the supplied fact; do not make them alternative true answers. Do not include the
+correct answer in distractors. The question must have the supplied fact as its
+unambiguous answer. Do not add facts that are not in the source.
+
+If the supplied fact is too short, ambiguous, or internally contradictory to
+support one unambiguous answer, do not invent missing details: return an empty
+question, exactly three empty distractor strings, and a concise explanation
+that the fact cannot support a reliable question.
